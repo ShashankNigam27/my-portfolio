@@ -419,3 +419,28 @@ html.calm { scroll-behavior: auto; }
 .card--wide { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(1rem, 3vw, 2.5rem); align-items: end; }
 .card--wide .stack { margin-top: 0; }
 @media (max-width: 960px) { .card--wide { grid-template-columns: 1fr; } }
+
+/* Résumé button in the header */
+.resume-btn {
+  display: inline-flex; align-items: center; gap: .35rem;
+  font: 800 .85rem/1 var(--body); text-transform: uppercase; letter-spacing: .04em; text-decoration: none;
+  background: var(--lime); color: var(--ink); border: var(--border); border-radius: 999px; padding: .5rem .9rem;
+  box-shadow: 3px 3px 0 var(--ink); transition: transform .2s var(--ease), box-shadow .2s var(--ease);
+}
+.resume-btn:hover { transform: translate(-2px, -2px) rotate(-2deg); box-shadow: 5px 5px 0 var(--ink); }
+@media (max-width: 720px) {
+  .resume-btn { margin-left: auto; }
+  .resume-btn + .motion-toggle { margin-left: 0; }
+}
+@media (max-width: 720px) {
+  /* Keep the header to two rows: toggle shows only its dot (label stays for screen readers) */
+  .motion-toggle { padding: .55rem; }
+  .motion-toggle [data-motion-label] {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+  .motion-toggle__dot { width: .9rem; height: .9rem; }
+  .nav { scrollbar-width: none; }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav a { padding: .45rem .4rem; }
+}
+@media (max-width: 360px) { .nav a { font-size: .72rem; padding: .45rem .25rem; } }
