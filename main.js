@@ -56,7 +56,6 @@
     'Fun fact: Shashank speaks Japanese too.',
     '232 tests in SmartHire. I sleep well.',
     'Looking for a Jan to Jun 2027 internship!',
-    'One person, one vote. Chayan checks.',
     'FlashDeal: 1,000 buyers, 50 units, 0 oversold.',
   ];
   let i = -1;

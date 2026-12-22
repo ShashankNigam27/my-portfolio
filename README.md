@@ -6,7 +6,7 @@ The site introduces my work and background, and is a small project in its own ri
 
 ## Highlights
 
-- **Featured projects:** SmartHire (explainable résumé screening), FlashDeal (a flash-sale backend that stays correct under concurrency, with load-test results), Chayan and NoteStack
+- **Featured projects:** SmartHire (explainable résumé screening), FlashDeal (a flash-sale backend that stays correct under concurrency, with load-test results), and NoteStack (an exam preparation app with OCR and AI-generated practice questions)
 - **Sections:** introduction, about, work, skills, achievements and education, contact
 - **Original illustration:** an interactive inline-SVG mascot whose eyes follow the cursor and which shares facts when clicked
 - **Motion with restraint:** headline reveal, scrolling ticker, scroll-triggered reveals and animated score bars, all switched off when the system asks for reduced motion, and pausable from a header toggle that remembers the choice
