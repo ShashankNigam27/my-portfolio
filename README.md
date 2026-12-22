@@ -1,28 +1,54 @@
-# Portfolio
+# Shashank Nigam · Portfolio
 
-Personal portfolio of Shashank Nigam. Plain static site: `index.html`, `styles.css`, `main.js`, `favicon.svg`. No build step, no external requests (system fonts, inline SVG).
+Personal portfolio of **Shashank Nigam**, a software developer focused on backend systems, data structures and algorithms. B.Tech in Information Technology at MITS Gwalior (2028).
 
-Open `index.html` in a browser, or serve the folder (for example `python -m http.server`) and visit it. Deploys as-is to Netlify, GitHub Pages or any static host.
+The site introduces my work and background, and is a small project in its own right: a hand-built, dependency-free static site with a bold, playful design, written to be fast, responsive and accessible.
 
-## Where the content came from
+## Highlights
 
-Taken from the SmartHire project (`Cornerstone 5th/src/content/developer.ts`, its README, and its git remote):
-name, role, tagline, location, about text, facts, skills, SmartHire summary/highlights/stack/score weights, Chayan and NoteStack descriptions and dates, competitive programming, Hacksagon 2026, education, email, LinkedIn and GitHub.
+- **Featured projects:** SmartHire (explainable résumé screening), FlashDeal (a flash-sale backend that stays correct under concurrency, with load-test results), Chayan and NoteStack
+- **Sections:** introduction, about, work, skills, achievements and education, contact
+- **Original illustration:** an interactive inline-SVG mascot whose eyes follow the cursor and which shares facts when clicked
+- **Motion with restraint:** headline reveal, scrolling ticker, scroll-triggered reveals and animated score bars, all switched off when the system asks for reduced motion, and pausable from a header toggle that remembers the choice
+- **Accessible:** semantic landmarks, skip link, one clear heading hierarchy, visible keyboard focus, AA colour contrast, labelled controls and a polite live region
+- **Fast:** no frameworks, no build step, no external fonts or requests; system font stacks and inline SVG only
 
-FlashDeal (in progress) comes from `Projects/flashdeal`: its README, `docs/benchmarks.md` (the v1 to v4 table), `server/package.json` (stack) and git history (started Dec 2026, repo URL from the remote).
+## Tech stack
 
-## Placeholders to fill in
+HTML5 · CSS3 (custom properties, Grid, Flexbox, `clamp()` fluid type) · vanilla JavaScript (IntersectionObserver, requestAnimationFrame)
 
-Search for `data-placeholder` (and `PLACEHOLDER` comments) in `index.html`. Each shows on the page as a dashed "TODO" badge.
+## Project structure
 
-- SmartHire live demo link
-- Chayan: tech stack and repository/demo link
-- NoteStack: tech stack and repository/demo link
-- Résumé PDF (put `resume.pdf` next to `index.html` and link it in the contact section)
-- Work experience / internships (none were listed; add to the "Achievements" timeline or a new column)
+```
+.
+├── index.html    # Page content and markup
+├── styles.css    # Design tokens, layout, components, responsive and reduced-motion rules
+├── main.js       # Progressive enhancements: motion toggle, scroll reveals, mascot interaction
+└── favicon.svg   # Site icon
+```
 
-Also check that `https://github.com/ShashankNigam27/smarthire-cornerstone` and `https://github.com/ShashankNigam27/flashdeal` are public before sharing the site; they came from the local git remotes. The FlashDeal benchmark numbers are copied from `docs/benchmarks.md`; update them if you re-run.
+The page is fully readable without JavaScript; the script only adds enhancements.
 
-## Motion and accessibility
+## Running locally
 
-Motion (title rise, mascot, marquee, scroll reveals) is off when the system asks for reduced motion, and the "Pause motion" button in the header turns it off by hand (remembered in localStorage). The mascot is a real button: clicking or pressing Enter shows a fact in a live region.
+Open `index.html` directly in a browser, or serve the folder:
+
+```bash
+python -m http.server 8000
+```
+
+Then visit http://localhost:8000.
+
+## Deployment
+
+The site is plain static files, so it deploys as-is to GitHub Pages, Netlify, Vercel or any static host. For GitHub Pages: **Settings → Pages → Deploy from a branch**, choose `main` and the root folder.
+
+## Contact
+
+- Email: [nigamshashank27@gmail.com](mailto:nigamshashank27@gmail.com)
+- LinkedIn: [linkedin.com/in/shashanknigam2712](https://www.linkedin.com/in/shashanknigam2712)
+- GitHub: [github.com/ShashankNigam27](https://github.com/ShashankNigam27)
+
+---
+
+© 2026 Shashank Nigam. All rights reserved.
