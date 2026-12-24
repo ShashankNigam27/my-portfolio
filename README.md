@@ -1,6 +1,8 @@
 # Shashank Nigam · Portfolio
 
-Personal portfolio of **Shashank Nigam**, a software developer focused on backend systems, data structures and algorithms. B.Tech in Information Technology at MITS Gwalior (2028).
+**Live site:** https://shashanknigam27.github.io/my-portfolio/
+
+Personal portfolio of **Shashank Nigam**, a backend-focused full-stack developer and full-stack development intern at Tribling Solutions. B.Tech in Information Technology at MITS Gwalior (2028).
 
 The site introduces my work and background, and is a small project in its own right: a hand-built, dependency-free static site with a bold, playful design, written to be fast, responsive and accessible.
 
@@ -41,13 +43,14 @@ Then visit http://localhost:8000.
 
 ## Deployment
 
-The site is plain static files, so it deploys as-is to GitHub Pages, Netlify, Vercel or any static host. For GitHub Pages: **Settings → Pages → Deploy from a branch**, choose `main` and the root folder.
+The site is plain static files, so it deploys as-is to GitHub Pages, Netlify, Vercel or any static host. For GitHub Pages: **Settings → Pages → Deploy from a branch**, choose `master` and the root folder.
 
 ## Contact
 
 - Email: [nigamshashank27@gmail.com](mailto:nigamshashank27@gmail.com)
 - LinkedIn: [linkedin.com/in/shashanknigam2712](https://www.linkedin.com/in/shashanknigam2712)
 - GitHub: [github.com/ShashankNigam27](https://github.com/ShashankNigam27)
+- LeetCode: [leetcode.com/u/xSKlavL7hP](https://leetcode.com/u/xSKlavL7hP/)
 
 ---
 

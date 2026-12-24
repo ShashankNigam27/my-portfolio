@@ -51,12 +51,14 @@
 
   const lines = [
     'I rank résumés AND tell you why.',
-    '600+ problems solved. Still counting.',
+    '700+ problems solved. Still counting.',
     'Hacksagon 2026 finalist. Not bad, right?',
+    'Top rank at Code Coalescence, too.',
     'Fun fact: Shashank speaks Japanese too.',
     '232 tests in SmartHire. I sleep well.',
-    'Looking for a Jan to Jun 2027 internship!',
+    'Interning at Tribling Solutions right now!',
     'FlashDeal: 1,000 buyers, 50 units, 0 oversold.',
+    '100 résumés scored in 18.2 seconds. Zoom.',
   ];
   let i = -1;
   buddy.addEventListener('click', () => {

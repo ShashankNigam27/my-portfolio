@@ -4,9 +4,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shashank Nigam · Backend developer</title>
+  <title>Shashank Nigam · Backend-focused full-stack developer</title>
   <meta name="description"
-    content="Shashank Nigam: B.Tech IT student at MITS Gwalior who builds secure, modular backend services and software that explains its own decisions.">
+    content="Shashank Nigam: backend-focused full-stack developer and B.Tech IT student at MITS Gwalior, building high-concurrency backends, explainable AI systems and secure APIs.">
   <meta name="theme-color" content="#141414">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -30,7 +30,8 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <a class="resume-btn" href="Shashank_Nigam_Resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span><span class="visually-hidden"> (PDF, opens in a new tab)</span></a>
+    <a class="resume-btn" href="Shashank_Nigam_Resume.pdf" target="_blank" rel="noopener">Résumé <span
+        aria-hidden="true">↗</span><span class="visually-hidden"> (PDF, opens in a new tab)</span></a>
     <button class="motion-toggle" type="button" aria-pressed="false" data-motion-toggle>
       <span class="motion-toggle__dot" aria-hidden="true"></span>
       <span data-motion-label>Pause motion</span>
@@ -41,8 +42,7 @@
     <!-- HERO -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="hero__copy">
-        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Open to a 6-month SDE internship · Jan to Jun
-          2027</p>
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Now: full-stack intern at Tribling Solutions</p>
         <h1 class="hero__title" id="hero-title">
           <span class="line"><span class="word">Shashank</span></span>
           <span class="line"><span class="word word--outline">Nigam</span><span
@@ -51,8 +51,8 @@
           <span class="line"><span class="word">that explain</span></span>
           <span class="line"><span class="word word--hl2">themselves.</span></span>
         </h1>
-        <p class="hero__lede">Software developer from Gwalior. Backend systems, data structures and algorithms, and a
-          soft spot for software that can show its working.</p>
+        <p class="hero__lede">Backend-focused full-stack developer from Gwalior. High-concurrency systems, secure APIs,
+          and a soft spot for software that can show its working.</p>
         <div class="hero__cta">
           <a class="btn btn--ink" href="#work">See the work <span aria-hidden="true">↓</span></a>
           <a class="btn btn--ghost" href="#contact">Say hello</a>
@@ -136,20 +136,20 @@
       </div>
       <div class="about__grid">
         <div class="about__text reveal">
-          <p class="big">I'm a B.Tech student in Information Technology at MITS Gwalior, graduating in 2028. I build
-            secure, modular backend services and REST APIs, on solid foundations in data structures and algorithms,
-            object-oriented design, operating systems and databases.</p>
-          <p>My Cornerstone project, SmartHire, ranks job candidates and, more importantly, shows exactly <em>why</em>.
-            I worked across the whole stack: React screens, a Node API, and a Python service that reads résumés with OCR
-            and compares them to a job with a sentence-embedding model, plus a small language model that runs on the
-            same machine to explain each score.</p>
-          <p>Outside coursework I've solved more than 700 algorithm problems on CodeChef and LeetCode, and reached the
-            finals of Hacksagon 2026 at ABV-IIITM Gwalior.</p>
+          <p class="big">I'm a backend-focused full-stack developer and a B.Tech student in Information Technology at
+            MITS Gwalior, graduating in 2028. I build with Node.js, Express, FastAPI and Flask on PostgreSQL, MongoDB
+            and Redis, and use React when a feature needs a frontend.</p>
+          <p>Right now I'm a full-stack development intern at Tribling Solutions, building the FastAPI and PostgreSQL
+            backend of Ricely. On the side I'm building FlashDeal, a flash-sale backend that stays correct when hundreds
+            of buyers hit the same stock at once. Before that, SmartHire ranked job candidates and, more importantly,
+            showed exactly <em>why</em>.</p>
+          <p>Outside coursework I've solved more than 700 algorithm problems on LeetCode and CodeChef, reached the
+            finals of Hacksagon 2026 at ABV-IIITM Gwalior, and took a top rank at Code Coalescence at MITS Gwalior.</p>
         </div>
         <dl class="facts reveal">
           <div class="fact fact--lime">
-            <dt>Looking for</dt>
-            <dd>SDE internship, Jan to Jun 2027</dd>
+            <dt>Currently</dt>
+            <dd>Full-stack intern, Tribling Solutions (remote)</dd>
           </div>
           <div class="fact fact--paper">
             <dt>Studying</dt>
@@ -161,7 +161,7 @@
           </div>
           <div class="fact fact--tomato">
             <dt>Hackathons</dt>
-            <dd>Hacksagon 2026 finalist, plus other national finals</dd>
+            <dd>Hacksagon 2026 finalist · Top rank, Code Coalescence</dd>
           </div>
           <div class="fact fact--paper">
             <dt>Speaks</dt>
@@ -184,20 +184,25 @@
 
       <article class="feature reveal" aria-labelledby="sh-title">
         <div class="feature__body">
-          <p class="tag">Flagship · Cornerstone project</p>
+          <p class="tag">Flagship · Aug to Nov 2026</p>
           <h3 id="sh-title" class="feature__title">SmartHire</h3>
           <p class="feature__sub">Explainable résumé screening</p>
           <p>A full-stack system that reads PDF, Word and scanned résumés, scores each one against a job in four parts,
             and ranks the candidates with a plain explanation behind every number.</p>
+          <ul class="metrics" aria-label="SmartHire in numbers">
+            <li><b>18.2 s</b><span>to score 100 résumés</span></li>
+            <li><b>98.5%</b><span>field-parsing accuracy</span></li>
+            <li><b>~19 ms</b><span>to re-rank 100 candidates</span></li>
+            <li><b>232</b><span>automated tests</span></li>
+          </ul>
           <ul class="ticks">
-            <li>A four-part score (skills, experience, education, text similarity) with weights recruiters can change,
-              plus server-side paging, filtering and sorting of the ranking</li>
-            <li>Meaning-based matching with Sentence-BERT, blended with keyword matching</li>
-            <li>Written explanations and interview questions from a small language model on the same computer, with
-              every answer fact-checked and a plain fallback</li>
-            <li>Blind screening that removes identity details and is verified, plus an audit trail that can't be edited
-            </li>
-            <li>OCR for scanned résumés, CSV and PDF export, an admin dashboard, and 232 automated tests</li>
+            <li>A Node.js API with a FastAPI scoring microservice that ranks candidates on an explainable four-part
+              score (skills, experience, education, text similarity), with weights recruiters can change</li>
+            <li>TF-IDF and Sentence-BERT matching, plus fact-checked explanations in 2.2 s from a local Qwen 2.5 3B
+              model (Ollama), so candidate data never goes to an external AI service</li>
+            <li>Blind screening that removes identity details, an audit trail that can't be edited, and OCR for scanned
+              résumés</li>
+            <li>Page load time cut by 77% with on-demand page loading</li>
           </ul>
           <ul class="stack" aria-label="SmartHire tech stack">
             <li>React</li>
@@ -205,17 +210,15 @@
             <li>Node.js</li>
             <li>Express</li>
             <li>MongoDB</li>
+            <li>Python</li>
             <li>FastAPI</li>
-            <li>spaCy</li>
-            <li>SBERT</li>
+            <li>Sentence-BERT</li>
             <li>Ollama</li>
           </ul>
           <div class="feature__links">
             <!-- Repository URL taken from SmartHire's git remote. Check it is public before sharing the site. -->
             <a class="btn btn--ink" href="https://github.com/ShashankNigam27/smarthire-cornerstone" rel="noopener">Code
               on GitHub <span aria-hidden="true">↗</span></a>
-            <!-- PLACEHOLDER: no live demo URL was found in SmartHire. Replace this span with a link when there is one. -->
-            <span class="btn btn--todo" data-placeholder>Live demo · link to add</span>
           </div>
         </div>
 
@@ -250,24 +253,23 @@
             sold twice. I built four buy strategies (naive, database row locks, atomic SQL updates, and Redis with a job
             queue) and load-tested each one for correctness and speed.</p>
           <ul class="ticks">
-            <li>Redis Lua script reserves stock in one atomic step; a BullMQ worker writes orders to PostgreSQL, retries
-              with backoff, and hands the unit back if it finally fails</li>
-            <li>Idempotency keys, one unit per customer, and a Redis rate limiter on the buy endpoint</li>
-            <li>A reconciliation script that checks Redis stock, Postgres stock and orders all agree after every run
-            </li>
-            <li>Experiments on isolation levels, connection-pool size and high stock, reported as medians of three runs
-            </li>
+            <li>Eliminated overselling under 200 concurrent buyers, going from a naive version (950 oversold on 50
+              units) to row locks and an atomic conditional UPDATE</li>
+            <li>An atomic Redis Lua reservation and a fault-tolerant BullMQ order pipeline (retries, compensation):
+              1,350 req/s, 2.2× the Postgres-only version, with p50 down from 276 ms to 124 ms</li>
+            <li>Idempotency keys (10 parallel duplicate requests create exactly one order), one-per-customer limits, a
+              Redis rate limiter and cache-aside reads</li>
+            <li>A reconciliation check that Redis and PostgreSQL agree after every run</li>
           </ul>
           <ul class="stack" aria-label="FlashDeal tech stack">
             <li>Node.js</li>
             <li>Express</li>
             <li>PostgreSQL</li>
-            <li>Redis</li>
+            <li>Redis (Lua)</li>
             <li>BullMQ</li>
             <li>Docker</li>
             <li>k6</li>
             <li>Vitest</li>
-            <li>Zod</li>
           </ul>
           <div class="feature__links">
             <!-- Repository URL taken from flashdeal's git remote. Check it is public before sharing the site. -->
@@ -321,17 +323,29 @@
       <div class="cards">
         <article class="card card--tomato card--wide reveal" aria-labelledby="ns-title">
           <div>
-            <p class="card__when">Mar to Apr 2026 · Backend and frontend</p>
+            <p class="card__when">Mar to Apr 2026 · Hacksagon 2026 finalist</p>
             <h3 id="ns-title" class="card__title">NoteStack</h3>
-            <p class="card__sub">Smart exam preparation app</p>
-            <p>A layered backend with secure REST APIs for uploading study material and generating practice questions, so
-              machine-learning features can be added without redesigning the core, plus the screens that use it.</p>
+            <p class="card__sub">AI exam preparation platform</p>
+            <ul class="ticks ticks--card">
+              <li>Built the Flask backend with modular blueprints for auth, uploads, notes and AI, on SQLite and
+                Firebase</li>
+              <li>Developed the Tailwind frontend with reusable components and pages for uploads, summaries and
+                practice papers</li>
+              <li>Integrated the team's ML services (OCR, TF-IDF, Gemini, T5) into one upload-to-exam-paper flow</li>
+            </ul>
           </div>
           <div>
             <ul class="stack" aria-label="NoteStack tech stack">
-              <li>Python</li><li>Flask</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Firebase</li><li>OCR</li><li>TF-IDF</li><li>Gemini API</li><li>T5</li>
+              <li>Python</li>
+              <li>Flask</li>
+              <li>SQLite</li>
+              <li>Firebase</li>
+              <li>JavaScript</li>
+              <li>Tailwind CSS</li>
+              <li>Gemini API</li>
             </ul>
-            <a class="btn btn--ink" href="https://github.com/ShashankNigam27/NoteStackIIITM" rel="noopener">Code on GitHub <span aria-hidden="true">↗</span></a>
+            <a class="btn btn--ink" href="https://github.com/ShashankNigam27/NoteStackIIITM" rel="noopener">Code on
+              GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </article>
       </div>
@@ -348,72 +362,73 @@
           <h3>Languages</h3>
           <ul>
             <li>C++</li>
-            <li>C</li>
-            <li>Python</li>
             <li>JavaScript</li>
+            <li>Python</li>
             <li>SQL</li>
+            <li>C</li>
           </ul>
         </div>
         <div class="skillset reveal">
-          <h3>Core</h3>
+          <h3>Backend</h3>
           <ul>
-            <li>Data structures &amp; algorithms</li>
-            <li>System design</li>
-            <li>Complexity analysis</li>
-            <li>Object-oriented design</li>
+            <li>Node.js</li>
+            <li>Express.js</li>
+            <li>FastAPI</li>
+            <li>Flask</li>
+            <li>SQLAlchemy</li>
+            <li>BullMQ</li>
+            <li>REST API design</li>
+            <li>JWT authentication</li>
           </ul>
         </div>
         <div class="skillset reveal">
-          <h3>CS fundamentals</h3>
+          <h3>Databases</h3>
           <ul>
-            <li>DBMS</li>
-            <li>Operating systems</li>
-            <li>Computer networks</li>
+            <li>PostgreSQL</li>
+            <li>MySQL</li>
+            <li>MongoDB</li>
+            <li>Redis</li>
           </ul>
         </div>
         <div class="skillset reveal">
-          <h3>Web</h3>
+          <h3>Frontend</h3>
           <ul>
             <li>React</li>
-            <li>Node.js</li>
-            <li>Flask</li>
-            <li>RESTful APIs</li>
             <li>HTML</li>
             <li>CSS</li>
             <li>Tailwind CSS</li>
           </ul>
         </div>
         <div class="skillset reveal">
-          <h3>Databases</h3>
-          <ul>
-            <li>MySQL</li>
-            <li>PostgreSQL</li>
-            <li>MongoDB Atlas</li>
-            <li>Firebase</li>
-            <li>Redis</li>
-          </ul>
-        </div>
-        <div class="skillset reveal">
-          <h3>Machine learning</h3>
-          <ul>
-            <li>NumPy</li>
-            <li>Pandas</li>
-            <li>Scikit-learn</li>
-            <li>TF-IDF</li>
-            <li>OCR</li>
-          </ul>
-        </div>
-        <div class="skillset reveal">
           <h3>Tools</h3>
           <ul>
-            <li>Git &amp; GitHub</li>
-            <li>Postman</li>
-            <li>Netlify</li>
+            <li>Git</li>
+            <li>GitHub</li>
             <li>Docker</li>
-            <li>BullMQ</li>
-            <li>k6 load testing</li>
+            <li>Postman</li>
+            <li>k6</li>
+            <li>Pytest</li>
             <li>Vitest</li>
-            <li>Agile workflow</li>
+            <li>Firebase</li>
+          </ul>
+        </div>
+        <div class="skillset reveal">
+          <h3>Core CS</h3>
+          <ul>
+            <li>Data structures &amp; algorithms</li>
+            <li>Object-oriented programming</li>
+          </ul>
+        </div>
+        <div class="skillset reveal">
+          <h3>AI / ML <small>(project use)</small></h3>
+          <ul>
+            <li>Pandas</li>
+            <li>NumPy</li>
+            <li>Scikit-learn</li>
+            <li>TF-IDF</li>
+            <li>Sentence-BERT</li>
+            <li>Ollama (local LLMs)</li>
+            <li>OCR</li>
           </ul>
         </div>
       </div>
@@ -427,23 +442,50 @@
       </div>
       <div class="path__cols">
         <div>
-          <h3 class="path__h">Achievements</h3>
+          <h3 class="path__h">Experience</h3>
+          <ol class="timeline">
+            <li class="reveal timeline__now">
+              <p class="timeline__when">Dec 2026 to present · Remote</p>
+              <h4>Intern, Full-Stack Development</h4>
+              <p class="timeline__where">Tribling Solutions Private Limited</p>
+              <ul class="ticks ticks--tight">
+                <li>Building the FastAPI and PostgreSQL backend of Ricely, an on-premises platform for collecting rice
+                  sample media</li>
+                <li>Implemented upload validation with SHA-256 duplicate detection, version history and a two-person
+                  approval flow</li>
+                <li>Set up authentication (Argon2, HttpOnly JWT cookies, rate limiting), Docker Compose and automated
+                  Pytest tests</li>
+              </ul>
+              <ul class="stack stack--small" aria-label="Tech used at Tribling Solutions">
+                <li>FastAPI</li>
+                <li>SQLAlchemy</li>
+                <li>PostgreSQL</li>
+                <li>React</li>
+                <li>Docker</li>
+                <li>Pytest</li>
+              </ul>
+            </li>
+          </ol>
+
+          <h3 class="path__h path__h--gap">Achievements</h3>
           <ol class="timeline">
             <li class="reveal">
               <p class="timeline__when">2026</p>
               <h4>Finalist, Hacksagon 2026</h4>
               <p class="timeline__where">ABV-IIITM Gwalior</p>
-              <p>Also a finalist in other national and institute-level hackathons, shipping backend-driven solutions
-                under tight deadlines.</p>
+              <p>Reached the finals with the team project NoteStack.</p>
+            </li>
+            <li class="reveal">
+              <h4>Top rank, Code Coalescence</h4>
+              <p class="timeline__where">Hackathon at MITS Gwalior</p>
             </li>
             <li class="reveal">
               <p class="timeline__when">Ongoing</p>
               <h4>Competitive programming</h4>
-              <p class="timeline__where">CodeChef and LeetCode</p>
-              <p>More than 700 problems solved, over 400 on CodeChef and over 200 on LeetCode, with regular rated
-                contests.</p>
+              <p class="timeline__where">LeetCode and CodeChef</p>
+              <p>More than 700 problems solved: 300+ on <a href="https://leetcode.com/u/xSKlavL7hP/"
+                  rel="noopener">LeetCode</a> and 400+ on CodeChef.</p>
             </li>
-            <!-- PLACEHOLDER: no internship or job was listed in SmartHire's profile. Add one here when there is one. -->
           </ol>
         </div>
         <div>
@@ -474,15 +516,18 @@
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <p class="kicker kicker--light">05 / Contact</p>
       <h2 id="contact-title" class="contact__title">Got a backend that needs <em>building?</em></h2>
-      <p class="contact__lede">I'm looking for a full-time, six-month software development internship from January to
-        June 2027. Drop me a line.</p>
+      <p class="contact__lede">I'm happy to talk about backend and full-stack roles, interesting systems problems, or
+        anything you've seen here. Drop me a line.</p>
       <a class="contact__mail" href="mailto:nigamshashank27@gmail.com">nigamshashank27@gmail.com</a>
       <ul class="socials">
         <li><a href="https://www.linkedin.com/in/shashanknigam2712" rel="noopener">LinkedIn <span
               aria-hidden="true">↗</span></a></li>
         <li><a href="https://github.com/ShashankNigam27" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
         </li>
-        <li><a href="Shashank_Nigam_Resume.pdf" download>Download résumé <span aria-hidden="true">↓</span><span class="visually-hidden"> (PDF)</span></a></li>
+        <li><a href="https://leetcode.com/u/xSKlavL7hP/" rel="noopener">LeetCode <span aria-hidden="true">↗</span></a>
+        </li>
+        <li><a href="Shashank_Nigam_Resume.pdf" download>Download résumé <span aria-hidden="true">↓</span><span
+              class="visually-hidden"> (PDF)</span></a></li>
       </ul>
     </section>
   </main>
